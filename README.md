@@ -1,1 +1,0 @@
-# Gymkhana-Election-IIIT-A
